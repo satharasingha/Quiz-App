@@ -1,0 +1,42 @@
+export const data = [
+  {
+    question: "What is the output of print(2 ** 3)?",
+    option1: "6",
+    option2: "8",
+    option3: "9",
+    option4: "5",
+    ans: 2,
+  },
+  {
+    question: "Which of the following is a mutable data type in Python?",
+    option1: "Tuple",
+    option2: "List",
+    option3: "String",
+    option4: "Integer",
+    ans: 2,
+  },
+  {
+    question: "Which keyword is used to define a function in Python?",
+    option1: "func",
+    option2: "def",
+    option3: "function",
+    option4: "lambda",
+    ans: 2,
+  },
+  {
+    question: "What is the correct way to write a for loop in Python?",
+    option1: "for (i=0; i<5; i++)",
+    option2: "for i in range(5):",
+    option3: "for i=1 to 5",
+    option4: "loop i from 1 to 5",
+    ans: 2,
+  },
+  {
+    question: "What will be the data type of x after x = 10 / 2?",
+    option1: "int",
+    option2: "float",
+    option3: "str",
+    option4: "bool",
+    ans: 2,
+  },
+];

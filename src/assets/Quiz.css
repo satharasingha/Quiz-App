@@ -1,0 +1,101 @@
+.container {
+    width: 640px;
+    margin: 100px auto;
+    background: linear-gradient(145deg, #fefefe, #f0f0f5);
+    color: #262626;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    border-radius: 15px;
+    padding: 40px 50px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: transform 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-5px);
+}
+
+.container hr {
+    height: 2px;
+    border: none;
+    background: #707070;
+    border-radius: 2px;
+}
+
+.container h2 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #333;
+}
+
+.container ul {
+    list-style: none;
+    padding: 0;
+}
+
+.container ul li {
+    display: flex;
+    align-items: center;
+    height: 70px;
+    padding: 0 20px;
+    border-radius: 10px;
+    border: 1px solid #bbb;
+    margin-bottom: 20px;
+    font-size: 20px;
+    cursor: pointer;
+    background: #fff;
+    transition: all 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.container ul li:hover {
+    transform: translateX(5px);
+    background: #e6f0ff; /* subtle blue highlight */
+}
+
+.container button {
+    margin: 20px auto 0;
+    width: 250px;
+    height: 50px;
+    background: linear-gradient(90deg, #007bff, #3399ff); /* blue gradient */
+    color: #fff;
+    font-size: 22px;
+    font-weight: 600;
+    border-radius: 12px;
+    cursor: pointer;
+    border: none;
+    transition: all 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 5px 15px rgba(0, 123, 255, 0.4);
+}
+
+.container button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 123, 255, 0.5);
+}
+
+.container .index {
+    margin: auto;
+    font-size: 18px;
+    font-weight: 500;
+    color: #555;
+}
+
+.container .correct {
+    background: #d4f5e9 !important;
+    border-color: #00c88c !important;
+    color: #056647;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(0, 200, 140, 0.3);
+    transform: scale(1.03);
+}
+
+.container .wrong {
+    background: #ffe8e8 !important;
+    border-color: #ff4a4a !important;
+    color: #b30000;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(255, 74, 74, 0.3);
+    transform: scale(1.03);
+}
